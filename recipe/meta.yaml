@@ -1,7 +1,7 @@
 {% set name = "elasticsearch" %}
-{% set version = "9.6.0" %}
+{% set version = "9.6.1" %}
 {% set bundle = "tar.gz" %}
-{% set hash_val = "eec53c1239ac1aa6f845d17aebd838c7dff1dceeb026e9c76a6e5495a37b5e03" %}
+{% set hash_val = "9a202de46ec0319f9531fa307c1c5c8585a1848fb2b6d2b8b0d2b15826ff1319" %}
 
 package:
   name: {{ name|lower }}
